@@ -1,0 +1,3 @@
+voorspelling_id,locatie_id,kpi_id,nulmeting,verwacht,marge
+1,1,1,40.0,16.7,6.2
+2,1,2,20.0,27.8,10.4

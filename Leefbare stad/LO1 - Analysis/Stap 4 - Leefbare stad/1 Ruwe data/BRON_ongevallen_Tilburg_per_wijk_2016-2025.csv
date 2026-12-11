@@ -1,0 +1,590 @@
+wijkcode,wijknaam,jaar,ongevallen_totaal,ongevallen_met_fiets_of_ebike,ongevallen_met_letsel_of_dood
+WK085510,Binnenstad,2016,93,2,9
+WK085510,Binnenstad,2017,95,12,7
+WK085510,Binnenstad,2018,80,18,11
+WK085510,Binnenstad,2019,71,14,7
+WK085510,Binnenstad,2020,63,14,7
+WK085510,Binnenstad,2021,71,23,8
+WK085510,Binnenstad,2022,83,20,9
+WK085510,Binnenstad,2023,85,16,5
+WK085510,Binnenstad,2024,79,11,12
+WK085510,Binnenstad,2025,58,13,10
+WK085511,Hoogvenne,2016,60,5,8
+WK085511,Hoogvenne,2017,50,8,4
+WK085511,Hoogvenne,2018,37,8,4
+WK085511,Hoogvenne,2019,43,3,2
+WK085511,Hoogvenne,2020,22,2,1
+WK085511,Hoogvenne,2021,59,14,6
+WK085511,Hoogvenne,2022,45,9,4
+WK085511,Hoogvenne,2023,56,12,5
+WK085511,Hoogvenne,2024,40,11,3
+WK085511,Hoogvenne,2025,30,5,7
+WK085512,Armhoef,2016,7,0,0
+WK085512,Armhoef,2017,5,1,0
+WK085512,Armhoef,2018,16,1,1
+WK085512,Armhoef,2019,4,1,1
+WK085512,Armhoef,2020,5,1,1
+WK085512,Armhoef,2021,11,1,2
+WK085512,Armhoef,2022,10,2,2
+WK085512,Armhoef,2023,12,1,2
+WK085512,Armhoef,2024,7,0,0
+WK085512,Armhoef,2025,7,3,1
+WK085513,Jeruzalem,2016,2,0,1
+WK085513,Jeruzalem,2017,1,0,0
+WK085513,Jeruzalem,2018,1,0,0
+WK085513,Jeruzalem,2019,5,0,1
+WK085513,Jeruzalem,2021,1,0,0
+WK085513,Jeruzalem,2022,3,0,1
+WK085513,Jeruzalem,2023,5,0,0
+WK085513,Jeruzalem,2024,4,0,1
+WK085513,Jeruzalem,2025,3,1,1
+WK085514,Fatima,2016,20,0,0
+WK085514,Fatima,2017,25,1,2
+WK085514,Fatima,2018,43,2,4
+WK085514,Fatima,2019,38,3,3
+WK085514,Fatima,2020,11,1,0
+WK085514,Fatima,2021,26,1,2
+WK085514,Fatima,2022,18,0,0
+WK085514,Fatima,2023,30,3,1
+WK085514,Fatima,2024,23,1,3
+WK085514,Fatima,2025,21,3,2
+WK085515,Broekhoven,2016,33,1,5
+WK085515,Broekhoven,2017,28,2,2
+WK085515,Broekhoven,2018,26,3,0
+WK085515,Broekhoven,2019,28,4,3
+WK085515,Broekhoven,2020,30,3,3
+WK085515,Broekhoven,2021,33,6,1
+WK085515,Broekhoven,2022,20,1,3
+WK085515,Broekhoven,2023,35,5,4
+WK085515,Broekhoven,2024,28,7,7
+WK085515,Broekhoven,2025,23,3,1
+WK085516,Oerle,2016,33,0,5
+WK085516,Oerle,2017,31,4,3
+WK085516,Oerle,2018,20,3,3
+WK085516,Oerle,2019,27,3,4
+WK085516,Oerle,2020,37,6,3
+WK085516,Oerle,2021,50,3,5
+WK085516,Oerle,2022,36,7,5
+WK085516,Oerle,2023,39,8,2
+WK085516,Oerle,2024,42,6,4
+WK085516,Oerle,2025,32,9,4
+WK085517,Korvel,2016,18,0,2
+WK085517,Korvel,2017,28,2,1
+WK085517,Korvel,2018,34,8,4
+WK085517,Korvel,2019,34,4,1
+WK085517,Korvel,2020,40,5,6
+WK085517,Korvel,2021,40,2,5
+WK085517,Korvel,2022,28,3,1
+WK085517,Korvel,2023,31,4,4
+WK085517,Korvel,2024,30,6,2
+WK085517,Korvel,2025,21,2,0
+WK085518,Trouwlaan - Uitvindersbuurt,2016,25,1,2
+WK085518,Trouwlaan - Uitvindersbuurt,2017,34,8,5
+WK085518,Trouwlaan - Uitvindersbuurt,2018,29,4,1
+WK085518,Trouwlaan - Uitvindersbuurt,2019,36,5,1
+WK085518,Trouwlaan - Uitvindersbuurt,2020,21,5,2
+WK085518,Trouwlaan - Uitvindersbuurt,2021,32,2,5
+WK085518,Trouwlaan - Uitvindersbuurt,2022,22,4,3
+WK085518,Trouwlaan - Uitvindersbuurt,2023,32,4,0
+WK085518,Trouwlaan - Uitvindersbuurt,2024,43,5,5
+WK085518,Trouwlaan - Uitvindersbuurt,2025,36,9,11
+WK085519,Sint Anna,2016,16,1,3
+WK085519,Sint Anna,2017,12,1,2
+WK085519,Sint Anna,2018,19,2,1
+WK085519,Sint Anna,2019,13,2,2
+WK085519,Sint Anna,2020,16,9,2
+WK085519,Sint Anna,2021,21,3,0
+WK085519,Sint Anna,2022,24,7,1
+WK085519,Sint Anna,2023,33,8,1
+WK085519,Sint Anna,2024,19,4,3
+WK085519,Sint Anna,2025,21,5,2
+WK085520,Noordhoek,2016,67,1,8
+WK085520,Noordhoek,2017,32,8,5
+WK085520,Noordhoek,2018,26,3,3
+WK085520,Noordhoek,2019,47,11,5
+WK085520,Noordhoek,2020,22,5,1
+WK085520,Noordhoek,2021,29,6,2
+WK085520,Noordhoek,2022,31,7,2
+WK085520,Noordhoek,2023,28,5,1
+WK085520,Noordhoek,2024,40,4,6
+WK085520,Noordhoek,2025,29,11,7
+WK085521,Spoorzone Zuid,2016,19,2,4
+WK085521,Spoorzone Zuid,2017,17,3,1
+WK085521,Spoorzone Zuid,2018,27,6,0
+WK085521,Spoorzone Zuid,2019,21,4,1
+WK085521,Spoorzone Zuid,2020,6,1,2
+WK085521,Spoorzone Zuid,2021,8,0,1
+WK085521,Spoorzone Zuid,2022,19,1,3
+WK085521,Spoorzone Zuid,2023,20,4,2
+WK085521,Spoorzone Zuid,2024,16,1,0
+WK085521,Spoorzone Zuid,2025,10,0,0
+WK085522,Bouwmeester,2016,26,1,2
+WK085522,Bouwmeester,2017,33,4,5
+WK085522,Bouwmeester,2018,28,5,2
+WK085522,Bouwmeester,2019,25,5,2
+WK085522,Bouwmeester,2020,15,5,2
+WK085522,Bouwmeester,2021,25,5,1
+WK085522,Bouwmeester,2022,19,6,2
+WK085522,Bouwmeester,2023,21,6,1
+WK085522,Bouwmeester,2024,30,6,6
+WK085522,Bouwmeester,2025,18,4,2
+WK085523,De Hasselt,2016,33,1,2
+WK085523,De Hasselt,2017,40,3,5
+WK085523,De Hasselt,2018,37,6,3
+WK085523,De Hasselt,2019,35,8,5
+WK085523,De Hasselt,2020,34,8,3
+WK085523,De Hasselt,2021,47,6,4
+WK085523,De Hasselt,2022,27,6,3
+WK085523,De Hasselt,2023,62,8,4
+WK085523,De Hasselt,2024,44,10,5
+WK085523,De Hasselt,2025,49,7,9
+WK085524,Het Goirke,2016,25,0,3
+WK085524,Het Goirke,2017,27,4,5
+WK085524,Het Goirke,2018,27,1,1
+WK085524,Het Goirke,2019,16,4,0
+WK085524,Het Goirke,2020,15,2,1
+WK085524,Het Goirke,2021,15,1,0
+WK085524,Het Goirke,2022,18,3,2
+WK085524,Het Goirke,2023,22,4,3
+WK085524,Het Goirke,2024,15,3,2
+WK085524,Het Goirke,2025,25,3,1
+WK085525,Groeseind-Hoefstraat,2016,21,0,4
+WK085525,Groeseind-Hoefstraat,2017,27,3,1
+WK085525,Groeseind-Hoefstraat,2018,27,6,1
+WK085525,Groeseind-Hoefstraat,2019,29,7,6
+WK085525,Groeseind-Hoefstraat,2020,33,7,3
+WK085525,Groeseind-Hoefstraat,2021,41,4,3
+WK085525,Groeseind-Hoefstraat,2022,33,9,7
+WK085525,Groeseind-Hoefstraat,2023,34,5,4
+WK085525,Groeseind-Hoefstraat,2024,29,9,1
+WK085525,Groeseind-Hoefstraat,2025,29,7,5
+WK085526,Loven-Besterd,2016,28,1,2
+WK085526,Loven-Besterd,2017,39,5,2
+WK085526,Loven-Besterd,2018,49,4,4
+WK085526,Loven-Besterd,2019,43,5,7
+WK085526,Loven-Besterd,2020,37,6,5
+WK085526,Loven-Besterd,2021,59,9,5
+WK085526,Loven-Besterd,2022,51,4,6
+WK085526,Loven-Besterd,2023,42,6,1
+WK085526,Loven-Besterd,2024,42,4,4
+WK085526,Loven-Besterd,2025,25,7,3
+WK085527,Theresia,2016,26,0,3
+WK085527,Theresia,2017,32,3,4
+WK085527,Theresia,2018,40,6,5
+WK085527,Theresia,2019,18,1,2
+WK085527,Theresia,2020,24,2,3
+WK085527,Theresia,2021,19,0,2
+WK085527,Theresia,2022,23,4,1
+WK085527,Theresia,2023,25,7,3
+WK085527,Theresia,2024,33,7,8
+WK085527,Theresia,2025,26,7,4
+WK085528,Spoorzone Noord,2016,8,1,1
+WK085528,Spoorzone Noord,2017,11,2,1
+WK085528,Spoorzone Noord,2018,14,2,2
+WK085528,Spoorzone Noord,2019,12,1,1
+WK085528,Spoorzone Noord,2020,3,2,2
+WK085528,Spoorzone Noord,2021,8,2,0
+WK085528,Spoorzone Noord,2022,3,1,0
+WK085528,Spoorzone Noord,2023,11,2,0
+WK085528,Spoorzone Noord,2024,16,4,2
+WK085528,Spoorzone Noord,2025,14,3,4
+WK085529,Kanaalzone,2016,33,5,7
+WK085529,Kanaalzone,2017,46,9,4
+WK085529,Kanaalzone,2018,57,6,4
+WK085529,Kanaalzone,2019,51,10,5
+WK085529,Kanaalzone,2020,35,7,3
+WK085529,Kanaalzone,2021,44,5,5
+WK085529,Kanaalzone,2022,37,7,2
+WK085529,Kanaalzone,2023,42,8,5
+WK085529,Kanaalzone,2024,44,6,9
+WK085529,Kanaalzone,2025,35,4,8
+WK085530,Moerenburg,2016,11,1,1
+WK085530,Moerenburg,2017,10,0,1
+WK085530,Moerenburg,2018,9,2,1
+WK085530,Moerenburg,2019,10,1,1
+WK085530,Moerenburg,2020,3,0,0
+WK085530,Moerenburg,2021,8,1,0
+WK085530,Moerenburg,2022,14,2,2
+WK085530,Moerenburg,2023,11,2,1
+WK085530,Moerenburg,2024,9,0,1
+WK085530,Moerenburg,2025,9,0,1
+WK085531,De Leij,2016,78,1,4
+WK085531,De Leij,2017,50,0,1
+WK085531,De Leij,2018,53,2,3
+WK085531,De Leij,2019,53,2,2
+WK085531,De Leij,2020,38,1,2
+WK085531,De Leij,2021,48,0,2
+WK085531,De Leij,2022,40,0,1
+WK085531,De Leij,2023,55,0,2
+WK085531,De Leij,2024,58,0,2
+WK085531,De Leij,2025,54,2,4
+WK085532,Groenewoud,2016,33,4,6
+WK085532,Groenewoud,2017,49,2,7
+WK085532,Groenewoud,2018,51,3,5
+WK085532,Groenewoud,2019,55,6,3
+WK085532,Groenewoud,2020,46,9,6
+WK085532,Groenewoud,2021,41,4,4
+WK085532,Groenewoud,2022,32,3,4
+WK085532,Groenewoud,2023,41,3,1
+WK085532,Groenewoud,2024,50,5,3
+WK085532,Groenewoud,2025,44,9,6
+WK085533,Stappegoor,2016,39,1,5
+WK085533,Stappegoor,2017,81,3,7
+WK085533,Stappegoor,2018,87,1,8
+WK085533,Stappegoor,2019,39,0,3
+WK085533,Stappegoor,2020,16,2,0
+WK085533,Stappegoor,2021,37,1,3
+WK085533,Stappegoor,2022,35,1,2
+WK085533,Stappegoor,2023,57,2,3
+WK085533,Stappegoor,2024,36,5,6
+WK085533,Stappegoor,2025,33,4,6
+WK085534,Bedrijventerrein Het Laar,2016,26,2,2
+WK085534,Bedrijventerrein Het Laar,2017,27,1,2
+WK085534,Bedrijventerrein Het Laar,2018,34,3,2
+WK085534,Bedrijventerrein Het Laar,2019,15,0,0
+WK085534,Bedrijventerrein Het Laar,2020,24,0,1
+WK085534,Bedrijventerrein Het Laar,2021,35,3,4
+WK085534,Bedrijventerrein Het Laar,2022,17,1,1
+WK085534,Bedrijventerrein Het Laar,2023,58,3,3
+WK085534,Bedrijventerrein Het Laar,2024,63,0,2
+WK085534,Bedrijventerrein Het Laar,2025,64,2,5
+WK085535,De Blaak,2016,66,2,6
+WK085535,De Blaak,2017,53,1,2
+WK085535,De Blaak,2018,41,2,2
+WK085535,De Blaak,2019,54,6,5
+WK085535,De Blaak,2020,33,1,3
+WK085535,De Blaak,2021,38,6,4
+WK085535,De Blaak,2022,28,1,1
+WK085535,De Blaak,2023,49,4,2
+WK085535,De Blaak,2024,50,7,9
+WK085535,De Blaak,2025,30,2,2
+WK085536,Zorgvlied,2016,25,0,4
+WK085536,Zorgvlied,2017,38,2,1
+WK085536,Zorgvlied,2018,38,6,6
+WK085536,Zorgvlied,2019,29,2,1
+WK085536,Zorgvlied,2020,23,4,0
+WK085536,Zorgvlied,2021,43,6,4
+WK085536,Zorgvlied,2022,21,1,1
+WK085536,Zorgvlied,2023,33,8,7
+WK085536,Zorgvlied,2024,22,4,2
+WK085536,Zorgvlied,2025,12,2,1
+WK085537,De Reit,2016,38,3,4
+WK085537,De Reit,2017,36,8,6
+WK085537,De Reit,2018,20,4,2
+WK085537,De Reit,2019,29,7,3
+WK085537,De Reit,2020,31,8,5
+WK085537,De Reit,2021,28,7,4
+WK085537,De Reit,2022,45,10,10
+WK085537,De Reit,2023,47,7,4
+WK085537,De Reit,2024,47,6,3
+WK085537,De Reit,2025,33,4,7
+WK085538,Het Zand,2016,130,6,13
+WK085538,Het Zand,2017,113,12,10
+WK085538,Het Zand,2018,119,24,16
+WK085538,Het Zand,2019,110,14,14
+WK085538,Het Zand,2020,74,7,12
+WK085538,Het Zand,2021,106,24,12
+WK085538,Het Zand,2022,133,28,14
+WK085538,Het Zand,2023,104,29,12
+WK085538,Het Zand,2024,117,21,18
+WK085538,Het Zand,2025,102,22,14
+WK085539,Wandelbos Noord,2016,34,5,4
+WK085539,Wandelbos Noord,2017,25,5,2
+WK085539,Wandelbos Noord,2018,17,2,3
+WK085539,Wandelbos Noord,2019,13,2,3
+WK085539,Wandelbos Noord,2020,21,4,2
+WK085539,Wandelbos Noord,2021,25,7,3
+WK085539,Wandelbos Noord,2022,31,6,5
+WK085539,Wandelbos Noord,2023,34,3,4
+WK085539,Wandelbos Noord,2024,16,4,2
+WK085539,Wandelbos Noord,2025,27,7,3
+WK085540,Wandelbos Zuid,2016,3,1,1
+WK085540,Wandelbos Zuid,2017,12,3,3
+WK085540,Wandelbos Zuid,2018,6,2,0
+WK085540,Wandelbos Zuid,2019,10,3,2
+WK085540,Wandelbos Zuid,2020,6,3,2
+WK085540,Wandelbos Zuid,2021,5,0,1
+WK085540,Wandelbos Zuid,2022,14,2,3
+WK085540,Wandelbos Zuid,2023,17,4,4
+WK085540,Wandelbos Zuid,2024,18,5,4
+WK085540,Wandelbos Zuid,2025,10,1,1
+WK085541,De Oude Warande,2016,8,0,0
+WK085541,De Oude Warande,2017,10,1,4
+WK085541,De Oude Warande,2018,8,0,1
+WK085541,De Oude Warande,2019,12,2,0
+WK085541,De Oude Warande,2020,7,0,2
+WK085541,De Oude Warande,2021,10,0,1
+WK085541,De Oude Warande,2022,5,0,0
+WK085541,De Oude Warande,2023,5,1,0
+WK085541,De Oude Warande,2024,8,1,0
+WK085541,De Oude Warande,2025,5,0,2
+WK085542,Stokhasselt,2016,28,0,4
+WK085542,Stokhasselt,2017,38,4,7
+WK085542,Stokhasselt,2018,36,3,0
+WK085542,Stokhasselt,2019,37,5,6
+WK085542,Stokhasselt,2020,31,5,4
+WK085542,Stokhasselt,2021,49,3,5
+WK085542,Stokhasselt,2022,29,2,3
+WK085542,Stokhasselt,2023,40,5,3
+WK085542,Stokhasselt,2024,35,6,4
+WK085542,Stokhasselt,2025,39,4,6
+WK085543,Heikant,2016,53,3,8
+WK085543,Heikant,2017,43,6,3
+WK085543,Heikant,2018,64,13,9
+WK085543,Heikant,2019,60,19,7
+WK085543,Heikant,2020,34,6,1
+WK085543,Heikant,2021,71,10,4
+WK085543,Heikant,2022,112,11,11
+WK085543,Heikant,2023,88,20,8
+WK085543,Heikant,2024,64,14,10
+WK085543,Heikant,2025,66,18,11
+WK085544,Quirijnstok,2016,20,2,2
+WK085544,Quirijnstok,2017,12,0,1
+WK085544,Quirijnstok,2018,14,1,2
+WK085544,Quirijnstok,2019,15,2,4
+WK085544,Quirijnstok,2020,19,1,2
+WK085544,Quirijnstok,2021,18,3,4
+WK085544,Quirijnstok,2022,20,0,2
+WK085544,Quirijnstok,2023,22,2,3
+WK085544,Quirijnstok,2024,21,6,7
+WK085544,Quirijnstok,2025,18,8,4
+WK085545,Ind.terrein Loven,2016,23,0,0
+WK085545,Ind.terrein Loven,2017,17,0,2
+WK085545,Ind.terrein Loven,2018,14,2,2
+WK085545,Ind.terrein Loven,2019,8,0,2
+WK085545,Ind.terrein Loven,2020,10,2,2
+WK085545,Ind.terrein Loven,2021,8,2,0
+WK085545,Ind.terrein Loven,2022,21,4,2
+WK085545,Ind.terrein Loven,2023,9,0,0
+WK085545,Ind.terrein Loven,2024,17,2,1
+WK085545,Ind.terrein Loven,2025,20,4,4
+WK085546,Bosscheweg,2016,6,1,2
+WK085546,Bosscheweg,2017,8,0,0
+WK085546,Bosscheweg,2018,4,0,0
+WK085546,Bosscheweg,2019,1,0,0
+WK085546,Bosscheweg,2020,3,0,1
+WK085546,Bosscheweg,2021,2,0,0
+WK085546,Bosscheweg,2022,3,0,0
+WK085546,Bosscheweg,2023,5,1,1
+WK085546,Bosscheweg,2024,2,0,1
+WK085546,Bosscheweg,2025,5,2,0
+WK085547,Gesworen Hoek,2016,22,2,2
+WK085547,Gesworen Hoek,2017,29,0,1
+WK085547,Gesworen Hoek,2018,18,1,1
+WK085547,Gesworen Hoek,2019,19,4,1
+WK085547,Gesworen Hoek,2020,15,1,2
+WK085547,Gesworen Hoek,2021,12,2,3
+WK085547,Gesworen Hoek,2022,5,0,0
+WK085547,Gesworen Hoek,2023,19,3,2
+WK085547,Gesworen Hoek,2024,17,3,3
+WK085547,Gesworen Hoek,2025,24,7,4
+WK085548,Huibeven,2016,10,2,1
+WK085548,Huibeven,2017,13,2,2
+WK085548,Huibeven,2018,11,2,1
+WK085548,Huibeven,2019,12,4,3
+WK085548,Huibeven,2020,21,0,5
+WK085548,Huibeven,2021,11,3,2
+WK085548,Huibeven,2022,22,6,2
+WK085548,Huibeven,2023,21,4,5
+WK085548,Huibeven,2024,27,3,5
+WK085548,Huibeven,2025,10,4,1
+WK085549,Campenhoef,2016,3,0,0
+WK085549,Campenhoef,2017,10,1,0
+WK085549,Campenhoef,2018,5,0,1
+WK085549,Campenhoef,2019,13,0,0
+WK085549,Campenhoef,2020,10,1,1
+WK085549,Campenhoef,2021,9,1,2
+WK085549,Campenhoef,2022,12,4,4
+WK085549,Campenhoef,2023,15,9,3
+WK085549,Campenhoef,2024,19,10,4
+WK085549,Campenhoef,2025,17,9,0
+WK085550,Heyhoef,2016,7,0,0
+WK085550,Heyhoef,2017,4,0,0
+WK085550,Heyhoef,2018,3,1,1
+WK085550,Heyhoef,2019,1,1,0
+WK085550,Heyhoef,2020,3,0,1
+WK085550,Heyhoef,2021,3,1,0
+WK085550,Heyhoef,2022,8,2,1
+WK085550,Heyhoef,2023,9,2,1
+WK085550,Heyhoef,2024,8,0,1
+WK085550,Heyhoef,2025,7,1,2
+WK085551,Heerevelden,2016,7,0,0
+WK085551,Heerevelden,2017,6,3,0
+WK085551,Heerevelden,2019,6,3,2
+WK085551,Heerevelden,2020,7,2,1
+WK085551,Heerevelden,2021,1,0,0
+WK085551,Heerevelden,2022,3,0,0
+WK085551,Heerevelden,2023,2,1,1
+WK085551,Heerevelden,2024,2,1,2
+WK085551,Heerevelden,2025,5,1,0
+WK085552,Dongewijk,2016,6,0,0
+WK085552,Dongewijk,2017,8,1,0
+WK085552,Dongewijk,2018,4,0,2
+WK085552,Dongewijk,2019,4,0,0
+WK085552,Dongewijk,2020,8,2,1
+WK085552,Dongewijk,2021,5,1,1
+WK085552,Dongewijk,2022,12,3,1
+WK085552,Dongewijk,2023,9,5,5
+WK085552,Dongewijk,2024,11,5,3
+WK085552,Dongewijk,2025,3,2,1
+WK085553,Tuindorp De Kievit,2016,11,1,2
+WK085553,Tuindorp De Kievit,2017,9,0,1
+WK085553,Tuindorp De Kievit,2018,8,2,2
+WK085553,Tuindorp De Kievit,2019,8,2,2
+WK085553,Tuindorp De Kievit,2020,7,3,3
+WK085553,Tuindorp De Kievit,2021,5,1,1
+WK085553,Tuindorp De Kievit,2022,8,1,1
+WK085553,Tuindorp De Kievit,2023,14,3,4
+WK085553,Tuindorp De Kievit,2024,15,4,2
+WK085553,Tuindorp De Kievit,2025,11,2,0
+WK085554,Leeuwerik,2016,10,0,1
+WK085554,Leeuwerik,2017,6,1,0
+WK085554,Leeuwerik,2018,13,1,1
+WK085554,Leeuwerik,2019,6,1,1
+WK085554,Leeuwerik,2020,7,1,1
+WK085554,Leeuwerik,2021,10,1,2
+WK085554,Leeuwerik,2022,5,0,0
+WK085554,Leeuwerik,2023,15,4,1
+WK085554,Leeuwerik,2024,6,1,1
+WK085554,Leeuwerik,2025,8,2,2
+WK085555,Dalem Noord,2016,5,0,0
+WK085555,Dalem Noord,2017,3,0,1
+WK085555,Dalem Noord,2018,3,0,0
+WK085555,Dalem Noord,2019,3,0,0
+WK085555,Dalem Noord,2020,3,0,0
+WK085555,Dalem Noord,2021,6,2,1
+WK085555,Dalem Noord,2022,4,1,0
+WK085555,Dalem Noord,2023,5,0,1
+WK085555,Dalem Noord,2024,5,0,1
+WK085555,Dalem Noord,2025,5,0,2
+WK085556,Dalem Zuid,2016,3,0,0
+WK085556,Dalem Zuid,2017,3,1,1
+WK085556,Dalem Zuid,2018,7,1,0
+WK085556,Dalem Zuid,2019,5,0,1
+WK085556,Dalem Zuid,2020,3,0,0
+WK085556,Dalem Zuid,2021,11,1,1
+WK085556,Dalem Zuid,2022,7,2,2
+WK085556,Dalem Zuid,2023,8,4,5
+WK085556,Dalem Zuid,2024,16,6,5
+WK085556,Dalem Zuid,2025,11,2,2
+WK085557,Koolhoven,2016,24,0,3
+WK085557,Koolhoven,2017,12,2,2
+WK085557,Koolhoven,2018,8,0,2
+WK085557,Koolhoven,2019,7,1,0
+WK085557,Koolhoven,2020,12,3,4
+WK085557,Koolhoven,2021,8,1,0
+WK085557,Koolhoven,2022,12,1,2
+WK085557,Koolhoven,2023,25,1,6
+WK085557,Koolhoven,2024,13,2,4
+WK085557,Koolhoven,2025,11,0,0
+WK085558,Witbrant,2016,3,0,2
+WK085558,Witbrant,2017,8,0,0
+WK085558,Witbrant,2018,10,2,3
+WK085558,Witbrant,2019,12,2,1
+WK085558,Witbrant,2020,10,1,1
+WK085558,Witbrant,2021,4,0,0
+WK085558,Witbrant,2022,5,0,1
+WK085558,Witbrant,2023,9,1,0
+WK085558,Witbrant,2024,13,3,1
+WK085558,Witbrant,2025,15,4,6
+WK085559,Bedrijventerrein Kraaiven,2016,53,2,6
+WK085559,Bedrijventerrein Kraaiven,2017,69,1,4
+WK085559,Bedrijventerrein Kraaiven,2018,54,2,5
+WK085559,Bedrijventerrein Kraaiven,2019,84,5,11
+WK085559,Bedrijventerrein Kraaiven,2020,48,1,4
+WK085559,Bedrijventerrein Kraaiven,2021,50,5,2
+WK085559,Bedrijventerrein Kraaiven,2022,41,7,11
+WK085559,Bedrijventerrein Kraaiven,2023,50,7,7
+WK085559,Bedrijventerrein Kraaiven,2024,38,3,0
+WK085559,Bedrijventerrein Kraaiven,2025,36,2,2
+WK085560,Bedrijventerrein Vossenberg,2016,50,1,7
+WK085560,Bedrijventerrein Vossenberg,2017,63,5,11
+WK085560,Bedrijventerrein Vossenberg,2018,39,5,4
+WK085560,Bedrijventerrein Vossenberg,2019,36,2,7
+WK085560,Bedrijventerrein Vossenberg,2020,32,2,5
+WK085560,Bedrijventerrein Vossenberg,2021,38,6,7
+WK085560,Bedrijventerrein Vossenberg,2022,51,8,9
+WK085560,Bedrijventerrein Vossenberg,2023,37,6,4
+WK085560,Bedrijventerrein Vossenberg,2024,41,11,4
+WK085560,Bedrijventerrein Vossenberg,2025,35,3,5
+WK085561,De Katsbogten,2016,44,1,1
+WK085561,De Katsbogten,2017,44,1,3
+WK085561,De Katsbogten,2018,44,1,1
+WK085561,De Katsbogten,2019,45,0,2
+WK085561,De Katsbogten,2020,33,0,4
+WK085561,De Katsbogten,2021,23,0,1
+WK085561,De Katsbogten,2022,36,0,4
+WK085561,De Katsbogten,2023,26,2,1
+WK085561,De Katsbogten,2024,23,1,1
+WK085561,De Katsbogten,2025,26,0,4
+WK085562,Buitengebied Tilburg Zuid-Oost,2016,3,0,0
+WK085562,Buitengebied Tilburg Zuid-Oost,2017,9,0,2
+WK085562,Buitengebied Tilburg Zuid-Oost,2018,8,0,0
+WK085562,Buitengebied Tilburg Zuid-Oost,2019,3,0,0
+WK085562,Buitengebied Tilburg Zuid-Oost,2021,3,0,0
+WK085562,Buitengebied Tilburg Zuid-Oost,2022,8,0,1
+WK085562,Buitengebied Tilburg Zuid-Oost,2023,11,0,0
+WK085562,Buitengebied Tilburg Zuid-Oost,2024,3,0,0
+WK085563,Buitengebied Tilburg Zuid-West,2016,134,0,10
+WK085563,Buitengebied Tilburg Zuid-West,2017,116,0,8
+WK085563,Buitengebied Tilburg Zuid-West,2018,166,3,4
+WK085563,Buitengebied Tilburg Zuid-West,2019,115,0,4
+WK085563,Buitengebied Tilburg Zuid-West,2020,93,2,6
+WK085563,Buitengebied Tilburg Zuid-West,2021,101,4,8
+WK085563,Buitengebied Tilburg Zuid-West,2022,113,3,5
+WK085563,Buitengebied Tilburg Zuid-West,2023,137,3,9
+WK085563,Buitengebied Tilburg Zuid-West,2024,117,4,9
+WK085563,Buitengebied Tilburg Zuid-West,2025,186,6,15
+WK085564,Buitengebied Tilburg Noord-Oost,2016,11,0,4
+WK085564,Buitengebied Tilburg Noord-Oost,2017,37,0,4
+WK085564,Buitengebied Tilburg Noord-Oost,2018,22,1,2
+WK085564,Buitengebied Tilburg Noord-Oost,2019,31,0,3
+WK085564,Buitengebied Tilburg Noord-Oost,2020,28,0,2
+WK085564,Buitengebied Tilburg Noord-Oost,2021,45,1,2
+WK085564,Buitengebied Tilburg Noord-Oost,2022,34,2,3
+WK085564,Buitengebied Tilburg Noord-Oost,2023,65,3,3
+WK085564,Buitengebied Tilburg Noord-Oost,2024,54,2,6
+WK085564,Buitengebied Tilburg Noord-Oost,2025,25,0,3
+WK085565,Buitengebied Tilburg Noord-West,2016,35,0,5
+WK085565,Buitengebied Tilburg Noord-West,2017,13,1,2
+WK085565,Buitengebied Tilburg Noord-West,2018,34,0,3
+WK085565,Buitengebied Tilburg Noord-West,2019,29,0,2
+WK085565,Buitengebied Tilburg Noord-West,2020,14,0,0
+WK085565,Buitengebied Tilburg Noord-West,2021,18,0,2
+WK085565,Buitengebied Tilburg Noord-West,2022,16,0,1
+WK085565,Buitengebied Tilburg Noord-West,2023,15,1,2
+WK085565,Buitengebied Tilburg Noord-West,2024,21,1,3
+WK085565,Buitengebied Tilburg Noord-West,2025,27,0,4
+WK085566,Berkel-Enschot,2016,124,2,9
+WK085566,Berkel-Enschot,2017,122,2,11
+WK085566,Berkel-Enschot,2018,102,6,9
+WK085566,Berkel-Enschot,2019,128,5,10
+WK085566,Berkel-Enschot,2020,112,3,6
+WK085566,Berkel-Enschot,2021,105,3,7
+WK085566,Berkel-Enschot,2022,122,8,11
+WK085566,Berkel-Enschot,2023,122,4,11
+WK085566,Berkel-Enschot,2024,118,7,9
+WK085566,Berkel-Enschot,2025,96,5,9
+WK085567,Udenhout,2016,40,0,7
+WK085567,Udenhout,2017,42,4,4
+WK085567,Udenhout,2018,41,2,6
+WK085567,Udenhout,2019,47,4,6
+WK085567,Udenhout,2020,35,4,3
+WK085567,Udenhout,2021,32,4,5
+WK085567,Udenhout,2022,36,2,1
+WK085567,Udenhout,2023,24,3,4
+WK085567,Udenhout,2024,39,2,5
+WK085567,Udenhout,2025,18,1,1
+WK085568,Biezenmortel,2016,24,0,2
+WK085568,Biezenmortel,2017,20,1,4
+WK085568,Biezenmortel,2018,21,0,2
+WK085568,Biezenmortel,2019,28,2,3
+WK085568,Biezenmortel,2020,22,1,0
+WK085568,Biezenmortel,2021,23,0,3
+WK085568,Biezenmortel,2022,26,0,2
+WK085568,Biezenmortel,2023,36,2,4
+WK085568,Biezenmortel,2024,24,1,2
+WK085568,Biezenmortel,2025,23,1,2
+onbekend,zonder locatie of buiten wijkgrens,2018,1,0,0
+onbekend,zonder locatie of buiten wijkgrens,2024,5,0,0
+onbekend,zonder locatie of buiten wijkgrens,2025,1,0,0

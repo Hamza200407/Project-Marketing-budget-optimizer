@@ -1,0 +1,9 @@
+stalling,gebied,beheer,capaciteit_leidend,bron_leidend,capaciteit_controle_veiligstallen,opmerking
+NS stalling Noord,Station,NS,3900,ProRail en NS 2021 (bevestigd),,niet in gemeentedataset met capaciteit
+NS stalling Zuid,Station,NS,3400,ProRail en NS 2021 (bevestigd),,niet in gemeentedataset met capaciteit
+Spoorzone Zwijsen,Station (grensgeval),Gemeente Tilburg,270,Fietsenstallingen (RP),,'270 (brom)fietsen': inclusief bromfietsen
+Pieter Vreedeplein,Centrum,Gemeente Tilburg,350,Fietsenstallingen (RP),580,verschil dataset en VeiligStallen: navragen
+Heuvel,Centrum,Gemeente Tilburg,1250,Fietsenstallingen (RP),1100,verschil dataset en VeiligStallen
+Katterug,Centrum,Gemeente Tilburg,200,Fietsenstallingen (RP),285,verschil dataset en VeiligStallen
+Concertzaal,Centrum,Gemeente Tilburg,,Fietsenstallingen (RP): 'Tijdelijk 200' (verouderd),400,weer open sinds 4-5-2026: actueel aantal opvragen
+Dwaalgebied,Centrum,Gemeente Tilburg,200,Fietsenstallingen (RP),,

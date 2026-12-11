@@ -1,0 +1,13 @@
+kpi,stad,jaar,waarde,eenheid,bron,status
+2a,Utrecht (hele stad),2025,27,% vaak last van fietsen op de stoep,"Utrecht Monitor, Lopen en fietsen",goede bron
+2a,Utrecht (wijk Binnenstad),2025,39,% vaak last van fietsen op de stoep,"Utrecht Monitor, Lopen en fietsen",goede bron
+2a,Amsterdam (stadsdeel West),2024,50,% (zeer) veel overlast fietsen op de stoep,"Gemeente Amsterdam O&S, Buurtenquête West 2024",afgevallen
+1a,Haarlem: Smedestraat,2023,99,"% bezet, hoogste meting (zaterdag)","Gemeente Haarlem, Uitvoeringsplan Fietsparkeren 2025",afgevallen
+1a,Haarlem: Botermarkt,2023,99,"% bezet, hoogste meting (zaterdag)","Gemeente Haarlem, Uitvoeringsplan Fietsparkeren 2025",afgevallen
+1a,Haarlem: Hortusplein,2023,91,"% bezet, hoogste meting (zaterdag)","Gemeente Haarlem, Uitvoeringsplan Fietsparkeren 2025",afgevallen
+1b,CROW-norm,2010,80,% bezet = vol,"CROW, Fietsparkeren",afgevallen
+1a,Eindhoven: station (behoefte 2030),2019,10400,plekken,"Bestemmingsplan Fietsenstalling Stationsplein Zuid, Eindhoven",afgevallen
+2c,Utrecht,2023,30656,fietsen verwijderd per jaar,"Gemeente Utrecht via DUIC, 10-4-2024",afgevallen
+2c,Haarlem,2023,5397,fietsen verwijderd per jaar,"Gemeente Haarlem, Uitvoeringsplan Fietsparkeren 2025",afgevallen
+1a,Leiden binnenstad (zaterdagmiddag),2022,176,% bezet (ca. 16.500 fietsen op ca. 9.400 plekken),"Gemeente Leiden, Uitvoeringsplan Fietsparkeren binnenstad 2023-2030 (telling Trajan)",goede bron
+1a,Leiden binnenstad (dinsdagmiddag),2022,154,% bezet (ca. 13.700 fietsen op ca. 8.900 plekken),"Gemeente Leiden, Uitvoeringsplan Fietsparkeren binnenstad 2023-2030 (telling Trajan)",goede bron

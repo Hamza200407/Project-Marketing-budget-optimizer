@@ -1,0 +1,31 @@
+gebied,volgorde,jaar,inwoners,ongevallen_totaal,fietsongevallen,letsel_of_dood,per_1000
+Pilot Moerenburg,1,2016,,11,1,1,
+Pilot Moerenburg,1,2017,45.0,10,0,1,
+Pilot Moerenburg,1,2018,40.0,9,2,1,
+Pilot Moerenburg,1,2019,50.0,10,1,1,
+Pilot Moerenburg,1,2020,50.0,3,0,0,
+Pilot Moerenburg,1,2021,50.0,8,1,0,
+Pilot Moerenburg,1,2022,55.0,14,2,2,
+Pilot Moerenburg,1,2023,50.0,11,2,1,
+Pilot Moerenburg,1,2024,55.0,9,0,1,
+Pilot Moerenburg,1,2025,55.0,9,0,1,
+Binnenstad en Spoorzone,2,2016,,120,5,14,
+Binnenstad en Spoorzone,2,2017,8315.0,123,17,9,2.04
+Binnenstad en Spoorzone,2,2018,8435.0,121,26,13,3.08
+Binnenstad en Spoorzone,2,2019,8575.0,104,19,9,2.22
+Binnenstad en Spoorzone,2,2020,8775.0,72,17,11,1.94
+Binnenstad en Spoorzone,2,2021,8675.0,87,25,9,2.88
+Binnenstad en Spoorzone,2,2022,8940.0,105,22,12,2.46
+Binnenstad en Spoorzone,2,2023,9620.0,116,22,7,2.29
+Binnenstad en Spoorzone,2,2024,10265.0,111,16,14,1.56
+Binnenstad en Spoorzone,2,2025,10325.0,82,16,14,1.55
+Heel Tilburg,3,2016,,1843,65,199,
+Heel Tilburg,3,2017,213695.0,1881,157,179,0.73
+Heel Tilburg,3,2018,213130.0,1874,194,166,0.91
+Heel Tilburg,3,2019,217240.0,1788,202,174,0.93
+Heel Tilburg,3,2020,218510.0,1411,171,145,0.78
+Heel Tilburg,3,2021,221945.0,1734,207,162,0.93
+Heel Tilburg,3,2022,224470.0,1736,223,181,0.99
+Heel Tilburg,3,2023,227720.0,2014,278,185,1.22
+Heel Tilburg,3,2024,229845.0,1892,261,229,1.14
+Heel Tilburg,3,2025,230310.0,1683,249,224,1.08

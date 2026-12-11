@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="nl"><head><meta charset="utf-8"><title>Meetdashboard fietsparkeren - ontwerp</title>
+<style>
+body{margin:0;font-family:Calibri,"Segoe UI",Arial,sans-serif;background:#eaeaea;color:#252423}
+header{background:#252423;color:#fff;padding:10px 18px;display:flex;justify-content:space-between;align-items:center}
+header h1{font-size:18px;margin:0;font-weight:600}
+.note{background:#fff4ce;border:1px solid #e3c770;padding:6px 12px;font-size:13px;margin:10px 18px}
+.wrap{display:flex}
+nav{width:190px;background:#f3f2f1;min-height:calc(100vh - 90px);padding-top:8px}
+nav button{display:block;width:100%;text-align:left;border:0;background:none;padding:11px 16px;font-size:14px;cursor:pointer;border-left:4px solid transparent}
+nav button.on{background:#fff;border-left-color:#f2c811;font-weight:600}
+main{flex:1;padding:14px 18px}
+.row{display:flex;gap:12px;margin-bottom:12px}
+.card{background:#fff;border:1px solid #d6d6d6;padding:10px 14px;flex:1}
+.card h3{margin:0 0 4px;font-size:13px;color:#605e5c;font-weight:600}
+.big{font-size:30px;font-weight:700}
+.ok{color:#107c10}.bad{color:#c50f1f}.muted{color:#605e5c;font-size:12px}
+.slicer select{font-size:14px;padding:4px}
+svg text{font-family:Calibri,Arial;font-size:12px}
+.page{display:none}.page.on{display:block}
+.story{font-size:12px;color:#605e5c;margin-bottom:8px}
+label{font-size:13px}
+</style></head><body>
+<header><h1>Meetdashboard fietsparkeren · Moerenburg</h1><span style="font-size:13px">Ontwerp (stap 6) · Leefbare Stad · Hamza</span></header>
+<div class="note">Dit is een klikbaar <b>ontwerp</b>, geen werkend dashboard. Echte data: nulmeting Moerenburg (8-12-2026) en Gilze (7-12-2026). De pilotweken zijn <b>voorbeelddata</b> om het ontwerp te laten zien. <label><input type="checkbox" id="demo" checked> voorbeelddata tonen</label></div>
+<div class="wrap">
+<nav>
+<button class="on" data-p="p1">1 · Fietsen naast de stalling</button>
+<button data-p="p2">2 · Bezetting stalling</button>
+<button data-p="p3">3 · Vergelijken sportparken<br><span class="muted">product backlog</span></button>
+</nav>
+<main>
+<div class="row"><div class="card slicer"><h3>Locatie</h3><select id="loc"><option>Moerenburg</option><option>Gilze</option></select></div>
+<div class="card"><h3>Nulmeting KPI A</h3><div class="big" id="k0">40%</div><div class="muted">8-12-2026, 19:00</div></div>
+<div class="card"><h3>Laatste meting KPI A</h3><div class="big" id="k1">–</div><div class="muted" id="k1d"></div></div>
+<div class="card"><h3>Doel gehaald? (gem. week 5-6 ≤ 23%)</h3><div class="big" id="k2">–</div><div class="muted">voorspelling 17% (11-23%)</div></div></div>
+<section class="page on" id="p1"><div class="story">User story 1 · Als bestuurslid wil ik per meetavond zien welk % fietsen naast de stalling staat, vergeleken met nulmeting en voorspelling, zodat ik na zes weken kan beslissen of de medewerker blijft.</div>
+<div class="card"><h3>KPI A: fietsen naast de stalling (%) per meetavond</h3><svg id="c1" width="100%" height="320" viewBox="0 0 800 320"></svg></div></section>
+<section class="page" id="p2"><div class="story">User story 2 · Als bestuurslid wil ik zien hoe vol de stalling is per meetavond, zodat ik weet of de stalling groot genoeg blijft.</div>
+<div class="card"><h3>KPI B: bezetting stalling (%) per meetavond · 150 plekken</h3><svg id="c2" width="100%" height="320" viewBox="0 0 800 320"></svg></div></section>
+<section class="page" id="p3"><div class="story">User story 3 (product backlog) · Als bestuurslid wil ik Moerenburg vergelijken met andere sportparken, zodat ik weet welk niveau haalbaar is.</div>
+<div class="card"><h3>KPI A per locatie (laatste meting)</h3><svg id="c3" width="100%" height="260" viewBox="0 0 800 260"></svg></div></section>
+</main></div>
+<script>
+const real={Moerenburg:[{d:'8-12 nul',in:30,naast:20,pl:150}],Gilze:[{d:'7-12',in:50,naast:10,pl:100}]};
+const demo=[[34,16],[38,12],[40,10],[41,9],[42,8],[43,8],[42,7],[44,7],[43,7],[44,6],[45,6],[44,6]];
+function data(loc){let r=real[loc].slice();if(loc==='Moerenburg'&&document.getElementById('demo').checked){demo.forEach((v,i)=>r.push({d:'w'+(Math.floor(i/2)+1)+(i%2?'b':'a'),in:v[0],naast:v[1],pl:150}))}return r.map(x=>({...x,A:Math.round(x.naast/(x.in+x.naast)*1000)/10,B:Math.round(x.in/x.pl*1000)/10}))}
+const S='http://www.w3.org/2000/svg';
+function el(t,a,p){const e=document.createElementNS(S,t);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e}
+function axes(svg,max,lbls){svg.innerHTML='';const X=60,W=720,H=260,T=20;for(let v=0;v<=max;v+=10){const y=T+H-v/max*H;el('line',{x1:X,x2:X+W,y1:y,y2:y,stroke:'#eee'},svg);el('text',{x:X-8,y:y+4,'text-anchor':'end'},svg).textContent=v+'%'}
+const step=W/Math.max(lbls.length,1);lbls.forEach((l,i)=>{el('text',{x:X+step*i+step/2,y:T+H+18,'text-anchor':'middle'},svg).textContent=l});return {X,W,H,T,step,y:v=>T+H-v/max*H,x:i=>X+step*i+step/2}}
+function draw(){const loc=document.getElementById('loc').value;const r=data(loc);
+const s1=document.getElementById('c1');const g=axes(s1,50,r.map(x=>x.d));
+if(loc==='Moerenburg'){el('rect',{x:g.X,y:g.y(23),width:g.W,height:g.y(11)-g.y(23),fill:'#cfe4ff'},s1);el('text',{x:g.X+g.W-4,y:g.y(23)-4,'text-anchor':'end',fill:'#2b6cb0'},s1).textContent='voorspelling 17% (11-23%)';
+el('line',{x1:g.X,x2:g.X+g.W,y1:g.y(40),y2:g.y(40),stroke:'#c05621','stroke-dasharray':'6 4'},s1);el('text',{x:g.X+4,y:g.y(40)-4,fill:'#c05621'},s1).textContent='nulmeting 40%'}
+el('polyline',{points:r.map((x,i)=>g.x(i)+','+g.y(x.A)).join(' '),fill:'none',stroke:'#118dff','stroke-width':3},s1);
+r.forEach((x,i)=>{const c=el('circle',{cx:g.x(i),cy:g.y(x.A),r:5,fill:'#118dff'},s1);el('title',{},c).textContent=x.d+': '+x.A+'% ('+x.naast+' van '+(x.in+x.naast)+')'});
+const s2=document.getElementById('c2');const h=axes(s2,100,r.map(x=>x.d));
+el('line',{x1:h.X,x2:h.X+h.W,y1:h.y(80),y2:h.y(80),stroke:'#c50f1f','stroke-dasharray':'6 4'},s2);el('text',{x:h.X+h.W-4,y:h.y(80)-4,'text-anchor':'end',fill:'#c50f1f'},s2).textContent='bijna vol (80%, aanname)';
+r.forEach((x,i)=>{const b=el('rect',{x:h.x(i)-h.step*0.3,y:h.y(x.B),width:h.step*0.6,height:h.y(0)-h.y(x.B),fill:'#12239e'},s2);el('title',{},b).textContent=x.d+': '+x.B+'% ('+x.in+' van '+x.pl+')'});
+const last=r[r.length-1];document.getElementById('k0').textContent=r[0].A+'%';document.getElementById('k1').textContent=last.A+'%';document.getElementById('k1d').textContent=last.d;
+const w56=r.filter(x=>/^w[56]/.test(x.d));const k2=document.getElementById('k2');
+if(w56.length){const m=w56.reduce((a,x)=>a+x.A,0)/w56.length;k2.textContent=(m<=23?'Ja ':'Nee ')+m.toFixed(1)+'%';k2.className='big '+(m<=23?'ok':'bad')}else{k2.textContent='nog niet';k2.className='big muted'}
+const s3=document.getElementById('c3');s3.innerHTML='';const locs=['Moerenburg','Gilze'];locs.forEach((l,i)=>{const v=data(l);const a=v[v.length-1].A;const y=30+i*90;
+el('text',{x:10,y:y+28},s3).textContent=l;el('rect',{x:130,y:y,width:a/50*600,height:40,fill:i?'#e66c37':'#118dff'},s3);el('text',{x:140+a/50*600,y:y+26},s3).textContent=a+'% · '+v[v.length-1].d+(v.length<3?' · te weinig metingen':'')})}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button,.page').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById(b.dataset.p).classList.add('on')});
+document.getElementById('loc').onchange=draw;document.getElementById('demo').onchange=draw;draw();
+</script></body></html>
